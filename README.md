@@ -7,6 +7,7 @@ I work in forensic and computational linguistics, with a focus on stylometry, au
 **Style Scalpel** is a lightweight forensic stylometric AI-text detector for Windows.  
 It is designed as an interpretable research tool, not a black-box accusation system.
 
+- Live system: https://stylescalpel.com
 - Detector repository: https://github.com/m0333ism-dev/Style-Scalpel
 - Feature graph maps: https://github.com/m0333ism-dev/Features-Graph-Map
 - OSF archive / DOI: https://doi.org/10.17605/OSF.IO/2D39J
